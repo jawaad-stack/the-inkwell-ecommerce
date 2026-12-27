@@ -1,4 +1,1 @@
-# Project Documentation
-
-This folder contains the official documentation
-and planning materials for The Inkwell project.
+This directory contains screenshots of The Inkwell website.
